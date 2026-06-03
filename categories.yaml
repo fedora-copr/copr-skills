@@ -1,0 +1,23 @@
+# Available skill categories
+
+categories:
+  - name: development
+    description: Code writing, review, and refactoring
+
+  - name: research
+    description: Information gathering and analysis
+
+  - name: productivity
+    description: Workflow automation and efficiency
+
+  - name: testing
+    description: Test generation and validation
+
+  - name: devops
+    description: CI/CD, deployment, and infrastructure
+
+  - name: documentation
+    description: Docs generation and maintenance
+
+  - name: security
+    description: Security analysis and hardening

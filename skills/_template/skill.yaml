@@ -1,0 +1,9 @@
+name: my-skill
+version: 0.1.0
+author: your-name
+description: One-line description of what this skill does
+category: development
+tags:
+  - example
+license: MIT
+min_claude_code_version: "1.0.0"
