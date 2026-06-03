@@ -1,0 +1,11 @@
+{
+  "name": "copr-skills",
+  "description": "Community marketplace for Claude Code skills",
+  "owner": {
+    "name": "Fedora Copr"
+  },
+  "metadata": {
+    "pluginRoot": "./skills"
+  },
+  "plugins": []
+}
