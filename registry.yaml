@@ -1,4 +1,9 @@
 # Skill registry — central index of all published skills
 # Add your skill here when submitting a PR
 
-skills: []
+skills:
+  - name: copr-release
+    path: skills/copr-release
+    category: devops
+    author: Copr Team
+    description: Release Copr RPM packages to Fedora.

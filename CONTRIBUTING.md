@@ -4,10 +4,13 @@
 
 1. Copy `skills/_template/` to `skills/<your-skill-name>/`
 2. Edit `skill.yaml` with your metadata
-3. Write your skill in `skill.md`
+3. Write your skill in `SKILL.md` (this file name must be uppercase — it's
+   the entrypoint both Claude Code and Cursor look for)
 4. Add a `README.md` with usage examples
-5. Add entry to `registry.yaml`
-6. Submit a pull request
+5. Add an entry to `registry.yaml`
+6. Add an entry to the `plugins` array in the root `.claude-plugin/marketplace.json`
+   (this is what makes `/plugin install <your-skill-name>@copr-skills` work)
+7. Submit a pull request
 
 ## Skill naming
 
