@@ -1,0 +1,12 @@
+name: copr-release
+version: 0.1.0
+author: Copr Team
+description: Release Copr RPM packages to Fedora.
+category: devops
+tags:
+  - copr
+  - release
+  - koji
+  - tito
+  - fedora
+license: MIT

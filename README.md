@@ -1,8 +1,9 @@
 # copr-skills
 
-Community marketplace for Claude Code skills.
+Community marketplace for Claude Code skills. Also usable from Cursor via a
+symlink-based install script.
 
-## Try in Claude Code, Claude.ai, and the API
+## Try in Claude Code, Cursor, Claude.ai, and the API
 
 ### Claude Code
 
@@ -26,6 +27,22 @@ Or install a specific plugin directly:
 
 After installing, use the skill by mentioning it in conversation.
 
+### Cursor
+
+Clone this repo, then run:
+
+```bash
+./scripts/install-cursor.sh
+```
+
+This installs (or updates) everything into `~/.cursor/`. Re-run it
+after `git pull` to pick up new or updated skills. Useful options:
+
+```bash
+./scripts/install-cursor.sh --target ./.cursor/skills   # install into a project instead of your home dir
+./scripts/install-cursor.sh --remove                    # uninstall
+```
+
 ### Claude.ai
 
 To use skills from this repository or upload custom skills, follow the instructions in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude#h_a4222fa77b).
@@ -39,9 +56,9 @@ Use skills via the Claude API. See the [Skills API Quickstart](https://docs.clau
 ```
 skills/
   <skill-name>/
-    skill.yaml       # metadata (name, version, author, description, tags)
-    skill.md          # skill implementation
-    README.md         # usage docs
+    SKILL.md                    # skill implementation (Claude Code / Cursor entrypoint)
+    skill.yaml                  # metadata
+    README.md                   # usage docs
 ```
 
 ## Submit a skill

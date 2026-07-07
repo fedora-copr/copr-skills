@@ -7,5 +7,12 @@
   "metadata": {
     "pluginRoot": "./skills"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "copr-release",
+      "source": "copr-release",
+      "description": "Release Copr RPM packages to Fedora.",
+      "tags": ["copr", "release", "koji", "tito", "fedora"]
+    }
+  ]
 }
