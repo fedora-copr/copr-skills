@@ -43,6 +43,13 @@ after `git pull` to pick up new or updated skills. Useful options:
 ./scripts/install-cursor.sh --remove                    # uninstall
 ```
 
+### Codex
+
+```bash
+./scripts/install-cursor.sh --target ~/.agents/skills   # install
+./scripts/install-cursor.sh --remove                    # uninstall
+```
+
 ### Claude.ai
 
 To use skills from this repository or upload custom skills, follow the instructions in [Using skills in Claude](https://support.claude.com/en/articles/12512180-using-skills-in-claude#h_a4222fa77b).
